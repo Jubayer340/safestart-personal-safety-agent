@@ -1,0 +1,1 @@
+{"description":"SafeStart Personal Safety Agent for Fly.io Hack-mas 2026. Runs on a Fly Sprite and uses the Sprites GitHub connector.","engines":{"node":">=18"},"license":"MIT","main":"src/server.js","name":"safestart-personal-safety-agent","private":true,"scripts":{"start":"node src/server.js","test":"node --test test/*.test.js"},"type":"commonjs","version":"1.0.0"}
