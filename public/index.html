@@ -43,6 +43,9 @@ textarea,input{width:100%;border-radius:20px;padding:17px;font:inherit;outline:n
 @media(max-width:900px){.links{display:none}.float-card{display:none}.split,.metrics{grid-template-columns:1fr}.hero{padding-top:112px}}
 @media(max-width:560px){.nav-in{padding:12px 14px}.badge{font-size:11px;padding:8px 10px}.hero{padding-left:16px;padding-right:16px}h1{font-size:clamp(50px,15vw,72px)}.stage{margin-top:42px}.section{padding-left:16px;padding-right:16px}.panel{border-radius:28px}.row button{flex:1 1 auto}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}.intro{display:none}}
+
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}.ticker{position:relative;z-index:3;display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:34px}.ticker span{padding:10px 14px;border-radius:999px;background:rgba(255,255,255,.07);border:1px solid var(--line);font-size:13px;font-variant-numeric:tabular-nums}.ticker b{color:#ffd9a0}.rail{display:flex;gap:9px;justify-content:center;flex-wrap:wrap;margin-top:18px}.rail span{padding:9px 13px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid var(--line);font-size:13px;font-weight:750}.rail span:first-child{background:var(--ivory);color:#24182f}.trust{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px;text-align:left}.trust div{padding:20px;border-radius:24px;background:rgba(255,255,255,.06);border:1px solid var(--line)}.trust b{display:block;font-size:22px;margin-bottom:6px}.trust span{color:var(--muted);font-size:14px;line-height:1.5}.metric b,.score,.float-card b{font-variant-numeric:tabular-nums}
+@media(max-width:900px){.trust{grid-template-columns:1fr}.ticker{width:100%;justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap;padding:0 2px 4px;scrollbar-width:none}.ticker span{white-space:nowrap}.rail{width:100%;justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap;padding:0 2px;scrollbar-width:none}.rail span{white-space:nowrap}}
 </style></head>
 <body>
 <div class="intro" aria-hidden="true"><div><div class="intro-mark">S</div><p>SafeStart</p></div></div>
@@ -53,6 +56,7 @@ textarea,input{width:100%;border-radius:20px;padding:17px;font:inherit;outline:n
 <h1>Safety, before<br><span>you click.</span></h1>
 <p class="lede">SafeStart checks suspicious links and messages, remembers what matters, and watches your GitHub signals. Calmly. Clearly. Before damage happens.</p>
 <div class="cta"><a class="btn" href="#check">Check a scam</a><a class="btn secondary" href="#agent">Talk to SafeStart</a></div>
+<div class="ticker" aria-label="Live safety signals"><span><b>Live</b> Fly Sprite</span><span><b>GitHub</b> connector protected</span><span><b>Score</b> before signing</span><span><b>Never</b> seed phrase or OTP</span></div><div class="rail" aria-label="Safety categories"><span>Scam links</span><span>Fake support</span><span>Airdrops</span><span>NFT mints</span><span>Wallet approvals</span></div>
 <div class="stage" aria-label="SafeStart product preview">
 <div class="float-card fc1"><b>21/100</b><span>High risk sample. Reasons explained in plain words.</span></div>
 <div class="phone"><div class="screen"><small>SafeStart Agent</small><h3>Pause.<br>Check first.</h3><p>One clear score before you connect, sign or send.</p><div class="ring"><div><b>21</b><span>Risk score</span></div></div><div class="mini"><div><span>Seed phrase request</span><b>Stop</b></div><div><span>Fake support DM</span><b>High risk</b></div><div><span>GitHub connector</span><b>Protected</b></div></div></div></div>
@@ -69,6 +73,7 @@ textarea,input{width:100%;border-radius:20px;padding:17px;font:inherit;outline:n
 <section class="section" id="signal"><div class="in center reveal">
 <div class="eyebrow">02 · Connected signal</div><h2>Your GitHub.<br>Without handing over the key.</h2><p class="sub" id="connectorText">Checking Sprites connector discovery.</p>
 <div class="metrics"><div class="metric"><b>Live</b><span>Profile, notifications and assigned issues through the connector.</span></div><div class="metric"><b>Outside</b><span>The GitHub token stays in Fly connector storage, not inside this Sprite.</span></div><div class="metric"><b>Clear</b><span>Only the safety brief comes back. No secret is shown here.</span></div></div>
+<div class="trust"><div><b>Token outside</b><span>Credential stays in connector storage, not in the Sprite.</span></div><div><b>Read only brief</b><span>Profile, notifications and assigned issues, explained plainly.</span></div><div><b>No secret shown</b><span>SafeStart never asks seed phrase, private key, password or OTP.</span></div></div>
 <div class="panel darkpanel"><div class="row" style="margin:0"><button id="githubBtn">Load GitHub safety brief</button></div><div id="githubResult" class="small" style="margin-top:18px"></div></div>
 </div></section>
 
